@@ -1,0 +1,22 @@
+{
+ "source": "조세특례제한법 제126조의2(신용카드 등 사용금액에 대한 소득공제)",
+ "checkedAt": "2026-12-27",
+ "years": {
+  "2026": {
+   "thresholdPercent": 25,
+   "creditPercent": 15,
+   "debitPercent": 30,
+   "salaryLine": 70000000,
+   "limitsUpToLine": [3000000, 3500000, 4000000],
+   "limitsAboveLine": [2500000, 2750000, 3000000]
+  },
+  "2027": {
+   "thresholdPercent": 25,
+   "creditPercent": 15,
+   "debitPercent": 30,
+   "salaryLine": 70000000,
+   "limitsUpToLine": [3000000, 3500000, 4000000],
+   "limitsAboveLine": [2500000, 2750000, 3000000]
+  }
+ }
+}
