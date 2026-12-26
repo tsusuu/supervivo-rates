@@ -8,7 +8,13 @@
    "debitPercent": 30,
    "salaryLine": 70000000,
    "limitsUpToLine": [3000000, 3500000, 4000000],
-   "limitsAboveLine": [2500000, 2750000, 3000000]
+   "limitsAboveLine": [2500000, 2750000, 3000000],
+   "marketPercent": 40,
+   "transitPercent": 40,
+   "culturePercent": 30,
+   "cultureOnlyUpToLine": true,
+   "extraLimitUpToLine": 3000000,
+   "extraLimitAboveLine": 2000000
   },
   "2027": {
    "thresholdPercent": 25,
@@ -16,7 +22,13 @@
    "debitPercent": 30,
    "salaryLine": 70000000,
    "limitsUpToLine": [3000000, 3500000, 4000000],
-   "limitsAboveLine": [2500000, 2750000, 3000000]
+   "limitsAboveLine": [2500000, 2750000, 3000000],
+   "marketPercent": 40,
+   "transitPercent": 0,
+   "culturePercent": 30,
+   "cultureOnlyUpToLine": false,
+   "extraLimitUpToLine": 2000000,
+   "extraLimitAboveLine": 1000000
   }
  }
 }
