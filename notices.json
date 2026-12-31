@@ -1,25 +1,66 @@
-{"notices": [
-  {"id": "privacy-2026-12-25", "date": "2026-12-25", "until": "2027-02-25", "minVersion": "1.2.5", "link": "privacy",
-   "title": {
-    "ko": "개인정보 처리방침이 변경되었어요",
-    "en": "Our privacy policy has changed",
-    "ja": "プライバシーポリシーを変更しました",
-    "zh-Hant": "隱私權政策已變更",
-    "zh-Hans": "隐私政策已变更",
-    "es": "Hemos cambiado la política de privacidad",
-    "it": "Abbiamo modificato l'informativa sulla privacy",
-    "fr": "Notre politique de confidentialité a changé",
-    "de": "Unsere Datenschutzerklärung wurde geändert",
-    "pt-BR": "Nossa política de privacidade mudou"},
-   "body": {
-    "ko": "지출에 붙인 영수증 사진을 iPhone 안에 저장해요.\n사진은 동의한 경우에만 Apple로 보내 읽어요.",
-    "en": "Receipt photos you attach to an expense are stored on your iPhone. They're sent to Apple for reading only if you agree. Receipt reading is available only with the South Korean App Store.",
-    "ja": "支出に付けたレシートの写真を iPhone の中に保存します。写真は、同意した場合にだけ Apple に送って読み取ります。レシート読み取りは韓国の App Store でのみ使えます。",
-    "zh-Hant": "附加到支出的收據照片會保存在你的 iPhone 上。只有在你同意時，照片才會傳送到 Apple 進行辨識。收據辨識僅限韓國 App Store。",
-    "zh-Hans": "附加到支出的收据照片会保存在你的 iPhone 上。只有在你同意时，照片才会发送到 Apple 进行识别。收据识别仅限韩国 App Store。",
-    "es": "Las fotos de recibos que adjuntas a un gasto se guardan en tu iPhone. Solo se envían a Apple para leerlas si das tu consentimiento. La lectura de recibos solo está disponible con la App Store de Corea del Sur.",
-    "it": "Le foto degli scontrini che alleghi a una spesa vengono conservate sul tuo iPhone. Vengono inviate ad Apple per la lettura solo se dai il consenso. La lettura degli scontrini è disponibile solo con l'App Store della Corea del Sud.",
-    "fr": "Les photos de reçus que vous joignez à une dépense sont conservées sur votre iPhone. Elles ne sont envoyées à Apple pour être lues que si vous donnez votre accord. La lecture des reçus est disponible uniquement avec l'App Store sud-coréen.",
-    "de": "Belegfotos, die du an eine Ausgabe anhängst, werden auf deinem iPhone gespeichert. Sie werden nur dann zum Lesen an Apple gesendet, wenn du zustimmst. Das Lesen von Belegen gibt es nur mit dem südkoreanischen App Store.",
-    "pt-BR": "As fotos de recibos que você anexa a um gasto ficam guardadas no seu iPhone. Elas só são enviadas à Apple para leitura se você concordar. A leitura de recibos está disponível só com a App Store da Coreia do Sul."}}
-]}
+{
+  "notices": [
+    {
+      "id": "privacy-2026-12-25",
+      "date": "2026-12-25",
+      "until": "2027-01-01",
+      "minVersion": "1.2.5",
+      "link": "privacy",
+      "title": {
+        "ko": "개인정보 처리방침이 변경되었어요",
+        "en": "Our privacy policy has changed",
+        "ja": "プライバシーポリシーを変更しました",
+        "zh-Hant": "隱私權政策已變更",
+        "zh-Hans": "隐私政策已变更",
+        "es": "Hemos cambiado la política de privacidad",
+        "it": "Abbiamo modificato l'informativa sulla privacy",
+        "fr": "Notre politique de confidentialité a changé",
+        "de": "Unsere Datenschutzerklärung wurde geändert",
+        "pt-BR": "Nossa política de privacidade mudou"
+      },
+      "body": {
+        "ko": "지출에 붙인 영수증 사진을 iPhone 안에 저장해요.\n사진은 동의한 경우에만 Apple로 보내 읽어요.",
+        "en": "Receipt photos you attach to an expense are stored on your iPhone. They're sent to Apple for reading only if you agree. Receipt reading is available only with the South Korean App Store.",
+        "ja": "支出に付けたレシートの写真を iPhone の中に保存します。写真は、同意した場合にだけ Apple に送って読み取ります。レシート読み取りは韓国の App Store でのみ使えます。",
+        "zh-Hant": "附加到支出的收據照片會保存在你的 iPhone 上。只有在你同意時，照片才會傳送到 Apple 進行辨識。收據辨識僅限韓國 App Store。",
+        "zh-Hans": "附加到支出的收据照片会保存在你的 iPhone 上。只有在你同意时，照片才会发送到 Apple 进行识别。收据识别仅限韩国 App Store。",
+        "es": "Las fotos de recibos que adjuntas a un gasto se guardan en tu iPhone. Solo se envían a Apple para leerlas si das tu consentimiento. La lectura de recibos solo está disponible con la App Store de Corea del Sur.",
+        "it": "Le foto degli scontrini che alleghi a una spesa vengono conservate sul tuo iPhone. Vengono inviate ad Apple per la lettura solo se dai il consenso. La lettura degli scontrini è disponibile solo con l'App Store della Corea del Sud.",
+        "fr": "Les photos de reçus que vous joignez à une dépense sont conservées sur votre iPhone. Elles ne sont envoyées à Apple pour être lues que si vous donnez votre accord. La lecture des reçus est disponible uniquement avec l'App Store sud-coréen.",
+        "de": "Belegfotos, die du an eine Ausgabe anhängst, werden auf deinem iPhone gespeichert. Sie werden nur dann zum Lesen an Apple gesendet, wenn du zustimmst. Das Lesen von Belegen gibt es nur mit dem südkoreanischen App Store.",
+        "pt-BR": "As fotos de recibos que você anexa a um gasto ficam guardadas no seu iPhone. Elas só são enviadas à Apple para leitura se você concordar. A leitura de recibos está disponível só com a App Store da Coreia do Sul."
+      }
+    },
+    {
+      "id": "privacy-2027-01-01",
+      "date": "2027-01-01",
+      "until": "2027-03-01",
+      "minVersion": "1.2.5",
+      "link": "privacy",
+      "title": {
+        "ko": "개인정보 처리방침이 변경되었어요",
+        "en": "Our privacy policy has changed",
+        "ja": "プライバシーポリシーを変更しました",
+        "zh-Hant": "隱私權政策已變更",
+        "zh-Hans": "隐私政策已变更",
+        "es": "Hemos cambiado la política de privacidad",
+        "it": "Abbiamo modificato l'informativa sulla privacy",
+        "fr": "Notre politique de confidentialité a changé",
+        "de": "Unsere Datenschutzerklärung wurde geändert",
+        "pt-BR": "Nossa política de privacidade mudou"
+      },
+      "body": {
+        "ko": "iCloud 동기화와 Supervivo+가 추가되어 처리방침이 변경되었어요. 오늘부터 적용돼요. 설정의 개인정보 처리방침에서 볼 수 있어요.",
+        "en": "We've updated our privacy policy to cover iCloud sync and Supervivo+. It applies from today. You can read it in Settings under Privacy Policy.",
+        "ja": "iCloud同期と Supervivo+ の追加に合わせて、プライバシーポリシーを変更しました。本日から適用されます。「設定」の「プライバシーポリシー」でご覧いただけます。",
+        "zh-Hant": "因新增 iCloud 同步和 Supervivo+，我們變更了隱私權政策，自今日起適用。你可以在「設定」的「隱私權政策」中查看。",
+        "zh-Hans": "因新增 iCloud 同步和 Supervivo+，我们变更了隐私政策，自今日起适用。你可以在“设置”的“隐私政策”中查看。",
+        "es": "Hemos actualizado la política de privacidad porque añadimos la sincronización con iCloud y Supervivo+. Se aplica desde hoy. Puedes leerla en Ajustes, en Política de privacidad.",
+        "it": "Abbiamo aggiornato l'informativa sulla privacy perché abbiamo aggiunto la sincronizzazione iCloud e Supervivo+. Si applica da oggi. Puoi leggerla in Impostazioni, alla voce Informativa sulla privacy.",
+        "fr": "Nous avons mis à jour notre politique de confidentialité pour y inclure la synchronisation iCloud et Supervivo+. Elle s'applique dès aujourd'hui. Vous pouvez la lire dans Réglages, sous Politique de confidentialité.",
+        "de": "Wir haben unsere Datenschutzerklärung geändert, weil iCloud-Sync und Supervivo+ dazugekommen sind. Sie gilt ab heute. Du findest sie in den Einstellungen unter Datenschutzerklärung.",
+        "pt-BR": "Atualizamos nossa política de privacidade porque incluímos a sincronização com iCloud e o Supervivo+. Ela vale a partir de hoje. Você pode ler em Ajustes, na Política de Privacidade."
+      }
+    }
+  ]
+}
